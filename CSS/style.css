@@ -1,0 +1,57 @@
+.center {
+  margin-left: 35%;
+  color: green;
+  margin-top: 30px;
+}
+
+.carousel-caption h3 {
+  font-size: 1.4rem;
+}
+.carousel-caption p {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+.btn-trailer {
+  font-size: 0.95rem;
+  padding: 6px 16px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .carousel-caption {
+    padding: 4px 6px;
+    bottom: 40px;
+  }
+  .carousel-caption h3 {
+    font-size: 0.75rem;
+    margin-bottom: 1px;
+  }
+  .carousel-caption p {
+    font-size: 0.6rem;
+    margin-bottom: 3px;
+  }
+
+  .carousel-caption .btn {
+    font-size: 0.45rem;
+    padding: 4px 8px;
+    line-height: 1.1;
+    border-radius: 3px;
+  }
+}
+
+/* Dekstop */
+@media (min-width: 577px) {
+  .carousel-caption h3 {
+    font-size: 2rem;
+    margin-bottom: 2px;
+  }
+  .carousel-caption p {
+    font-size: 2rem;
+    margin-bottom: 3px;
+  }
+
+  .btn-trailer {
+    font-size: 1rem;
+    padding: 6px 12px;
+  }
+}
