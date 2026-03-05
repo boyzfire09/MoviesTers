@@ -4,6 +4,7 @@ MoviesTers adalah project sederhana bertema katalog film yang dibangun menggunak
 layout sehingga dapat diakses dengan baik di desktop maupun mobile. 
 
 ✨ Features 
+
 ✔ Modern UI Design  
 ✔ Bootstrap Grid System  
 ✔ Movie Card Component  
